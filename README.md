@@ -1,5 +1,7 @@
 # GTA 5 Military Battle
 
+[![build](https://github.com/2xDeveloper/gta5-military-battle/actions/workflows/build.yml/badge.svg)](https://github.com/2xDeveloper/gta5-military-battle/actions/workflows/build.yml)
+
 A single player mod for GTA V on PC. The player and four computer-controlled teammates hold an arena against waves of enemy soldiers that get bigger every time.
 
 ![The four built-in arenas](docs/arenas.png)
