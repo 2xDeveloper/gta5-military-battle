@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Example of a custom battle location.
+  Copy this file to "scripts\Locations" in the game folder and change the coordinates.
+  Every .xml file in that folder becomes one more location in the menu.
+-->
+<BattleMap>
+  <Name>My Custom Base</Name>
+  <Center X="-2047" Y="3132" Z="32" />
+  <BoundaryRadius>180</BoundaryRadius>
+  <EnemySpawnPoints>
+    <Point X="-2150" Y="3220" Z="32" />
+    <Point X="-2140" Y="3180" Z="32" />
+    <Point X="-2120" Y="3140" Z="32" />
+    <Point X="-2080" Y="3160" Z="32" />
+    <Point X="-2050" Y="3200" Z="32" />
+  </EnemySpawnPoints>
+  <FriendlySpawnPoints>
+    <Point X="-2047" Y="3132" Z="32" />
+    <Point X="-2035" Y="3140" Z="32" />
+    <Point X="-2055" Y="3125" Z="32" />
+    <Point X="-2040" Y="3118" Z="32" />
+    <Point X="-2060" Y="3145" Z="32" />
+  </FriendlySpawnPoints>
+</BattleMap>
